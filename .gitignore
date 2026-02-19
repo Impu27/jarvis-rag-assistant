@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# JARVIS generated folders (too large for git, rebuilt locally)
+chroma_db/
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+
+# OS clutter
+Thumbs.db          
+
+# IDE config
+.vscode/
+.idea/
+*.suo
