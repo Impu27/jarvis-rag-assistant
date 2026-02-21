@@ -33,7 +33,7 @@ jarvis_app.py  (at query time)
 ```bash
 # Install Ollama (runs LLM locally — no API key needed)
 # https://ollama.ai
-ollama pull llama3.2:1b
+ollama pull llama3.2:3b
 ```
 
 ### 2 — Install Python dependencies
